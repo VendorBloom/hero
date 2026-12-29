@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>There is a little hero in your product</title>
+<meta name="description" content="Show us where. You get the finished film first, and pay only if you love it.">
+<meta name="theme-color" content="#0a0c13">
+<meta property="og:type" content="website">
+<meta property="og:title" content="There is a little hero in your product.">
+<meta property="og:description" content="Show us where. You get the finished film first, and pay only if you love it.">
+<!-- When the page has its address: put the full one here (https://.../img/preview.jpg), most apps ignore a short one. -->
+<meta property="og:image" content="https://vendorbloom.github.io/hero/img/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A drooping plant on a desk in the evening. Its pot says: I'm fine.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" href="type/dm-sans-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/im-fine.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="page.css">
+<script src="page.js" defer></script>
+</head>
+<body>
+<main>
+  <div class="first">
+    <h1><span>There is a <em>little hero</em></span> <span>in your product.</span></h1>
+
+    <!-- One figure is one film. Order here = order of the figures on the shelf below. data-poster is loaded after the first film runs. -->
+    <section class="stage" aria-label="Films">
+      <div class="light" aria-hidden="true"></div>
+      <div class="strip" tabindex="-1">
+        <figure class="film" data-note="Sipling is an invented app." data-light="#ecd9ae">
+          <div class="frame">
+            <video src="films/im-fine.mp4" poster="img/im-fine.webp" data-still="img/im-fine-still.webp" width="720" height="1280" muted playsinline preload="metadata" title="I'm fine" aria-label="Film, 18 seconds: a very thirsty plant can see the water. The watering can has no arms either, so somebody has to tell the human.">
+              <track kind="captions" srclang="en" label="English" src="films/im-fine.vtt">
+            </video>
+          </div>
+        </figure>
+        <figure class="film" data-note="Pair &amp; Square is an invented shoe repair." data-light="#d0863f">
+          <div class="frame">
+            <video src="films/since-the-wedding.mp4" data-poster="img/since-the-wedding.webp" data-still="img/since-the-wedding-still.webp" width="720" height="1280" muted playsinline preload="none" title="Since the wedding" aria-label="Film, 18 seconds: two shoes have not spoken since the wedding. They get new soles and dance again.">
+              <track kind="captions" srclang="en" label="English" src="films/since-the-wedding.vtt">
+            </video>
+          </div>
+        </figure>
+        <figure class="film" data-note="Roost is an invented phone network." data-light="#c98a5a">
+          <div class="frame">
+            <video src="films/four.mp4" data-poster="img/four.webp" data-still="img/four-still.webp" width="720" height="1280" muted playsinline preload="none" title="Four." aria-label="Film, 48 seconds: the first signal bar of a phone does the work of four, until the other three finally come home.">
+              <track kind="captions" srclang="en" label="English" src="films/four.vtt">
+            </video>
+          </div>
+        </figure>
+        <figure class="film" data-note="Palm Street Kitchen and all names in it are invented." data-light="#e9edf2">
+          <div class="frame">
+            <video src="films/eleven-orders.mp4" data-poster="img/eleven-orders.webp" data-still="img/eleven-orders-still.webp" width="720" height="1280" muted playsinline preload="none" title="Eleven orders" aria-label="Film, 30 seconds: Friday night, eleven people want dinner, and every order becomes a ticket in the kitchen.">
+              <track kind="captions" srclang="en" label="English" src="films/eleven-orders.vtt">
+            </video>
+          </div>
+        </figure>
+        <figure class="film" data-note="Dunlin and all names in it are invented." data-light="#cfe3dc">
+          <div class="frame">
+            <video src="films/one-of-212.mp4" data-poster="img/one-of-212.webp" data-still="img/one-of-212-still.webp" width="720" height="1280" muted playsinline preload="none" title="One of 212" aria-label="Film, 45 seconds: one of 212 pay slips is wrong. Ruth finds it, and all of them fly off like a flock of birds.">
+              <track kind="captions" srclang="en" label="English" src="films/one-of-212.vtt">
+            </video>
+          </div>
+        </figure>
+        <div class="film yours" data-note="No mail program? Write to vendorabloom@gmail.com" data-light="#e0a05a">
+          <div class="frame">
+            <a class="tell" href="mailto:vendorabloom@gmail.com?subject=Our%20little%20hero&amp;body=Your%20product%20%28link%29%3A%0D%0A%0D%0A%0D%0AWhat%20do%20people%20never%20understand%20about%20it%3F%0D%0A%0D%0A%0D%0AWhere%20should%20the%20film%20run%3F%0D%0A%0D%0A">
+              <img data-src="img/yours.webp" width="720" height="1280" alt="The same desk in the evening. A lamp lights an empty place.">
+              <strong>What do people never understand about <em>yours?</em></strong>
+              <span class="pill">Tell us</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="shelf" role="group" aria-label="The little heroes">
+      <div class="row">
+        <button class="toy plant" type="button" aria-current="true" title="Play: I'm fine, 18 seconds"><img src="img/toy-plant.webp" width="384" height="264" alt="A drooping plant. Its pot says: I'm fine."><span>thirsty plant</span></button>
+        <button class="toy shoes" type="button" title="Play: Since the wedding, 18 seconds"><img src="img/toy-shoes.webp" width="375" height="176" alt="Two blue shoes, back to back."><span>two shoes</span></button>
+        <button class="toy bars" type="button" title="Play: Four, 48 seconds"><img src="img/toy-bars.webp" width="268" height="232" alt="Four signal bars, small to tall."><span>signal bars</span></button>
+        <button class="toy ticket" type="button" title="Play: Eleven orders, 30 seconds"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='263' height='420'/%3E" data-src="img/toy-ticket.webp" width="263" height="420" alt="A kitchen ticket, number 112, with a red tick."><span>order ticket</span></button>
+        <button class="toy slip" type="button" title="Play: One of 212, 45 seconds"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='427' height='300'/%3E" data-src="img/toy-pay-slip.webp" width="427" height="300" alt="A folded slip of paper: Daniel, 2,622.00."><span>pay slip</span></button>
+      </div>
+      <a class="toy yours tell" title="Show us your product, opens an email" href="mailto:vendorabloom@gmail.com?subject=Our%20little%20hero&amp;body=Your%20product%20%28link%29%3A%0D%0A%0D%0A%0D%0AWhat%20do%20people%20never%20understand%20about%20it%3F%0D%0A%0D%0A%0D%0AWhere%20should%20the%20film%20run%3F%0D%0A%0D%0A"><img src="img/toy-yours.webp" width="329" height="440" alt="An empty place in the light, with a question mark."><span>yours?</span></a>
+    </div>
+
+    <p class="note">Sipling is an invented app.</p>
+    <p class="say">Show us where. You get the finished film first, and pay only if you love it.</p>
+    <a class="go tell" href="mailto:vendorabloom@gmail.com?subject=Our%20little%20hero&amp;body=Your%20product%20%28link%29%3A%0D%0A%0D%0A%0D%0AWhat%20do%20people%20never%20understand%20about%20it%3F%0D%0A%0D%0A%0D%0AWhere%20should%20the%20film%20run%3F%0D%0A%0D%0A">Show us your product</a>
+    <p class="made">Made with AI tools, voice included. Yours to use anywhere.</p>
+  </div>
+
+  <div class="more">
+    <ol class="steps">
+      <li>You tell us what people never understand.</li>
+      <li>You get the film, finished.</li>
+      <li><span>Love it? It is yours.</span> <span>Almost? We change it for free.</span> <span>Not for you? You owe nothing.</span></li>
+    </ol>
+    <p class="who">Vendora, Accra. Every message gets an answer the same day.</p>
+  </div>
+</main>
+</body>
+</html>
